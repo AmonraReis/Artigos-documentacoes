@@ -1,0 +1,18 @@
+🏭 Smoke Testing (Teste de Fumaça): Valida a funcionalidade básica após o desenvolvimento da API para garantir que não haja problemas imediatos.
+
+📋 Functional Testing (Teste Funcional): Desenvolve um plano de teste com base nos requisitos funcionais para verificar se a API atua conforme o esperado.
+
+🤝 Integration Testing (Teste de Integração): Combina múltiplas chamadas de API para testar a funcionalidade ponta a ponta e a transmissão de dados.
+
+🔄 Regression Testing (Teste de Regressão): Garante que novas funcionalidades ou correções de bugs não comprometam funcionalidades já existentes da API.
+
+⚖️ Load Testing (Teste de Carga): Simula diferentes níveis de carga para avaliar o desempenho e a capacidade sob diversas condições.
+
+💥 Stress Testing (Teste de Estresse): Submete a API a cargas extremamente altas para avaliar o funcionamento sob condições extremas.
+
+🔒 Security Testing (Teste de Segurança): Protege a API contra ameaças externas, identificando vulnerabilidades.
+
+🖥️ UI Testing (Teste de Interface do Usuário): Garante a interação correta entre a interface e a API, assegurando a exibição correta dos dados.
+
+🧩 Fuzz Testing (Teste de Fuzzing): Injeta dados inválidos para identificar vulnerabilidades e possíveis falhas no sistema.
+
